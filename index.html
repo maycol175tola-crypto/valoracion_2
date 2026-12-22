@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduOnline | Cursos en línea</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+ <div class="container">
+  <a class="navbar-brand fw-bold marca" href="#">EduOnline<span>.</span></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="menuPrincipal">
+   <ul class="navbar-nav ms-auto">
+    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Categorías</a><ul class="dropdown-menu">
+     <li><a class="dropdown-item" href="#cursos">Programación</a></li><li><a class="dropdown-item" href="#cursos">Diseño</a></li><li><a class="dropdown-item" href="#cursos">Marketing</a></li><li><a class="dropdown-item" href="#cursos">Ofimática</a></li><li><a class="dropdown-item" href="#cursos">Idiomas</a></li></ul></li>
+    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Plataformas</a><ul class="dropdown-menu">
+     <li><a class="dropdown-item" href="#beneficios">Aula virtual</a></li><li><a class="dropdown-item" href="#beneficios">Clases grabadas</a></li><li><a class="dropdown-item" href="#beneficios">Material de estudio</a></li><li><a class="dropdown-item" href="#beneficios">Certificados</a></li><li><a class="dropdown-item" href="#beneficios">Soporte</a></li></ul></li>
+    <li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Nosotros</a><ul class="dropdown-menu">
+     <li><a class="dropdown-item" href="#nosotros">Quiénes somos</a></li><li><a class="dropdown-item" href="#nosotros">Nuestro objetivo</a></li><li><a class="dropdown-item" href="#nosotros">Docentes</a></li><li><a class="dropdown-item" href="#nosotros">Preguntas frecuentes</a></li><li><a class="dropdown-item" href="#contacto">Contacto</a></li></ul></li>
+   </ul><a class="btn btn-principal ms-lg-3 mt-2 mt-lg-0" href="#cursos">Ver cursos</a>
+  </div>
+ </div>
+</nav>
+<main>
+ <section class="container py-4">
+  <div id="carruselEdu" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+   <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carruselEdu" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+    <button type="button" data-bs-target="#carruselEdu" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+    <button type="button" data-bs-target="#carruselEdu" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+    <button type="button" data-bs-target="#carruselEdu" data-bs-slide-to="3" aria-label="Diapositiva 4"></button>
+    <button type="button" data-bs-target="#carruselEdu" data-bs-slide-to="4" aria-label="Diapositiva 5"></button>
+   </div>
+   <div class="carousel-inner rounded-4 overflow-hidden">
+    <div class="carousel-item active"><img src="img/banner-1.jpg" class="d-block w-100" alt="Aprende a programar"></div>
+    <div class="carousel-item"><img src="img/banner-2.jpg" class="d-block w-100" alt="Diseña tus ideas"></div>
+    <div class="carousel-item"><img src="img/banner-3.jpg" class="d-block w-100" alt="Mejora tus negocios"></div>
+    <div class="carousel-item"><img src="img/banner-4.jpg" class="d-block w-100" alt="Marketing digital"></div>
+    <div class="carousel-item"><img src="img/banner-5.jpg" class="d-block w-100" alt="Aprende a tu ritmo"></div>
+   </div>
+   <button class="carousel-control-prev" type="button" data-bs-target="#carruselEdu" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span><span class="visually-hidden">Anterior</span></button>
+   <button class="carousel-control-next" type="button" data-bs-target="#carruselEdu" data-bs-slide="next"><span class="carousel-control-next-icon"></span><span class="visually-hidden">Siguiente</span></button>
+  </div>
+ </section>
+ <section class="container py-4" id="beneficios">
+  <div class="text-center mb-4"><p class="texto-mini mb-1">APRENDE ALGO NUEVO</p><h1 class="titulo-seccion">Cursos para avanzar a tu ritmo</h1><p class="text-secondary">Clases prácticas y contenidos pensados para estudiantes.</p></div>
+  <div class="row g-4" id="cursos"><div class="col-12 col-md-6 col-lg-4"><article class="card curso-card h-100">
+<img src="img/html-css.jpg" class="card-img-top" alt="Ilustración del curso HTML y CSS desde cero">
+<div class="card-body d-flex flex-column"><div class="d-flex justify-content-between align-items-center mb-2"><span class="badge nivel">Principiante</span><span class="categoria">Curso</span></div>
+<h2 class="h5 card-title">HTML y CSS desde cero</h2><p class="card-text text-secondary">Construye tu primera página web.</p>
+<div class="datos-curso mt-auto"><span>Duración: 4 semanas</span><strong class="precio">Bs. 120</strong></div>
+<button class="btn btn-inscribir w-100 mt-3" data-curso="HTML y CSS desde cero" data-precio="120">Inscribirse</button></div></article></div>
+<div class="col-12 col-md-6 col-lg-4"><article class="card curso-card h-100">
+<img src="img/javascript.jpg" class="card-img-top" alt="Ilustración del curso JavaScript básico">
+<div class="card-body d-flex flex-column"><div class="d-flex justify-content-between align-items-center mb-2"><span class="badge nivel">Principiante</span><span class="categoria">Curso</span></div>
+<h2 class="h5 card-title">JavaScript básico</h2><p class="card-text text-secondary">Agrega interacción a tus páginas.</p>
+<div class="datos-curso mt-auto"><span>Duración: 5 semanas</span><strong class="precio">Bs. 150</strong></div>
+<button class="btn btn-inscribir w-100 mt-3" data-curso="JavaScript básico" data-precio="150">Inscribirse</button></div></article></div>
+<div class="col-12 col-md-6 col-lg-4"><article class="card curso-card h-100">
+<img src="img/diseno.jpg" class="card-img-top" alt="Ilustración del curso Diseño gráfico básico">
+<div class="card-body d-flex flex-column"><div class="d-flex justify-content-between align-items-center mb-2"><span class="badge nivel">Básico</span><span class="categoria">Curso</span></div>
+<h2 class="h5 card-title">Diseño gráfico básico</h2><p class="card-text text-secondary">Aprende color, composición y tipografía.</p>
+<div class="datos-curso mt-auto"><span>Duración: 4 semanas</span><strong class="precio">Bs. 130</strong></div>
+<button class="btn btn-inscribir w-100 mt-3" data-curso="Diseño gráfico básico" data-precio="130">Inscribirse</button></div></article></div>
+<div class="col-12 col-md-6 col-lg-4"><article class="card curso-card h-100">
+<img src="img/marketing.jpg" class="card-img-top" alt="Ilustración del curso Marketing para redes">
+<div class="card-body d-flex flex-column"><div class="d-flex justify-content-between align-items-center mb-2"><span class="badge nivel">Básico</span><span class="categoria">Curso</span></div>
+<h2 class="h5 card-title">Marketing para redes</h2><p class="card-text text-secondary">Prepara contenido para redes sociales.</p>
+<div class="datos-curso mt-auto"><span>Duración: 3 semanas</span><strong class="precio">Bs. 100</strong></div>
+<button class="btn btn-inscribir w-100 mt-3" data-curso="Marketing para redes" data-precio="100">Inscribirse</button></div></article></div>
+<div class="col-12 col-md-6 col-lg-4"><article class="card curso-card h-100">
+<img src="img/excel.jpg" class="card-img-top" alt="Ilustración del curso Excel para estudiantes">
+<div class="card-body d-flex flex-column"><div class="d-flex justify-content-between align-items-center mb-2"><span class="badge nivel">Básico</span><span class="categoria">Curso</span></div>
+<h2 class="h5 card-title">Excel para estudiantes</h2><p class="card-text text-secondary">Organiza datos y crea tablas.</p>
+<div class="datos-curso mt-auto"><span>Duración: 3 semanas</span><strong class="precio">Bs. 110</strong></div>
+<button class="btn btn-inscribir w-100 mt-3" data-curso="Excel para estudiantes" data-precio="110">Inscribirse</button></div></article></div>
+<div class="col-12 col-md-6 col-lg-4"><article class="card curso-card h-100">
+<img src="img/ingles.jpg" class="card-img-top" alt="Ilustración del curso Inglés inicial">
+<div class="card-body d-flex flex-column"><div class="d-flex justify-content-between align-items-center mb-2"><span class="badge nivel">Principiante</span><span class="categoria">Curso</span></div>
+<h2 class="h5 card-title">Inglés inicial</h2><p class="card-text text-secondary">Practica vocabulario y frases cotidianas.</p>
+<div class="datos-curso mt-auto"><span>Duración: 6 semanas</span><strong class="precio">Bs. 140</strong></div>
+<button class="btn btn-inscribir w-100 mt-3" data-curso="Inglés inicial" data-precio="140">Inscribirse</button></div></article></div></div>
+  <div class="resumen-inscripcion mt-4"><div><strong>Mis inscripciones</strong><p class="mb-0 text-secondary small">Resumen de los cursos seleccionados</p></div><div class="resumen-numeros"><span>Cantidad: <b id="cantidad">0</b></span><span>Total: <b id="total">Bs. 0</b></span></div></div>
+ </section>
+ <section class="container py-5" id="nosotros"><div class="row align-items-center g-4">
+  <div class="col-md-6"><p class="texto-mini mb-1">SOBRE NOSOTROS</p><h2 class="titulo-seccion">Aprender también puede ser sencillo.</h2><p class="text-secondary">EduOnline es una propuesta de plataforma educativa donde los estudiantes pueden encontrar cursos introductorios, estudiar desde casa y desarrollar nuevas habilidades.</p><a href="#contacto" class="btn btn-principal">Conócenos</a></div>
+  <div class="col-md-6"><div class="nota-info"><h3 class="h5">¿Qué ofrecemos?</h3><ul class="mb-0"><li>Material organizado por temas.</li><li>Contenidos para comenzar desde cero.</li><li>Acceso flexible desde computadora o celular.</li><li>Prácticas para reforzar lo aprendido.</li></ul></div></div>
+ </div></section>
+</main>
+<footer class="footer mt-4" id="contacto"><div class="container py-5"><div class="row g-4">
+ <div class="col-md-4"><h3 class="h5 text-white">EduOnline</h3><p class="small">Una plataforma de ejemplo para aprender y compartir conocimientos.</p><p class="small mb-1">Dirección: Santa Cruz, Bolivia</p><p class="small mb-1">Teléfono: +591 700 00000</p><p class="small">Correo: contacto@eduonline.com</p></div>
+ <div class="col-md-4"><h3 class="h5 text-white">Enlaces rápidos</h3><ul class="list-unstyled small"><li><a href="#cursos">Nuestros cursos</a></li><li><a href="#nosotros">Sobre nosotros</a></li><li><a href="#beneficios">Beneficios</a></li><li><a href="#">Inicio</a></li></ul></div>
+ <div class="col-md-4"><h3 class="h5 text-white">Redes sociales</h3><p class="small">Encuéntranos en nuestras redes:</p><div class="redes"><a href="#contacto">Facebook</a><a href="#contacto">Instagram</a><a href="#contacto">YouTube</a></div></div>
+ </div><hr class="border-secondary"><p class="text-center small mb-0">© 2026 EduOnline - Proyecto académico de Diseño WEB I.</p></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/script.js"></script>
+</body></html>
